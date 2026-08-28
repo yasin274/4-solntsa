@@ -1,0 +1,19 @@
+[build]
+  # Статический сайт: сборки нет, публикуем папку как есть.
+  publish = "."
+
+# Пока это макет, а не боевой сайт компании, — закрываем от поисковиков,
+# чтобы превью не выдавалось как официальный сайт «4 Солнца».
+# После утверждения и замены выдуманных цен на реальные — удалить эту секцию
+# и строку Disallow в robots.txt.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

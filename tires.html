@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Шиномонтаж и хранение шин — 4 Солнца, Большая Татарская 7к2</title>
+<meta name="description" content="Шиномонтаж в центре Москвы: переобувка всех колёс от 3500 ₽, балансировка, ремонт проколов, правка дисков, сезонное хранение шин. 420 м от метро Новокузнецкая.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="4 Солнца — на главную">
+      <span class="logo__mark" aria-hidden="true">4</span>
+      <span class="logo__txt"><b>4 Солнца</b><span>Большая Татарская 7к2</span></span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="services.html">Услуги и цены</a>
+      <a href="tires.html" aria-current="page">Шиномонтаж</a>
+      <a href="about.html">О комплексе</a>
+      <a href="index.html#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__cta">
+      <a class="header__tel" href="tel:+74956680833">+7 (495) 668-08-33</a>
+      <a class="btn" href="#contacts">Записаться</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="index.html">Главная</a>
+  <a href="services.html">Услуги и цены</a>
+  <a href="tires.html">Шиномонтаж</a>
+  <a href="about.html">О комплексе</a>
+  <a href="index.html#reviews">Отзывы</a>
+  <a href="#contacts">Контакты</a>
+  <a href="tel:+74956680833">+7 (495) 668-08-33</a>
+  <a class="btn" href="#contacts">Записаться</a>
+</div>
+
+<main id="top">
+
+<section class="phero">
+  <div class="wrap phero__in">
+    <nav class="crumbs" aria-label="Хлебные крошки">
+      <a href="index.html">Главная</a><i>/</i><span aria-current="page">Шиномонтаж</span>
+    </nav>
+    <p class="eyebrow">Шиномонтаж</p>
+    <h1>Переобуться в центре<br>и не везти шины домой</h1>
+    <p class="lead">Комплект из четырёх колёс — от 3 500 ₽ в зависимости от диаметра.
+      Снятый комплект моем и увозим на отапливаемый склад, а к следующему сезону
+      привозим прямо к вашей записи.</p>
+
+    <div class="hero__stats" style="max-width:780px">
+      <div class="stat"><b data-count="3500" data-suffix=" ₽">0</b><span>от, за комплект</span></div>
+      <div class="stat"><b data-count="60" data-suffix=" мин">0</b><span>обычный срок</span></div>
+      <div class="stat"><b data-count="4">0</b><span>поста в боксе</span></div>
+      <div class="stat"><b data-count="21" data-suffix=":00">0</b><span>работаем до</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CALCULATOR ============================ -->
+<section class="section section--tight" id="calc">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Калькулятор</p>
+        <h2>Сколько выйдет у вас</h2>
+        <p class="lead">Диаметр колёс влияет на цену переобувки, балансировки, ремонта прокола
+          и правки диска. Хранение, мойка и химчистка от размера не зависят.</p>
+      </div>
+    </div>
+
+    <div class="calc rv">
+      <div class="calc__panel">
+        <p class="calc__label">Диаметр колёс</p>
+        <div class="seg" role="group" aria-label="Диаметр колёс">
+          <button type="button" data-mult="1" aria-pressed="true">R13–R15<small>3 500 ₽</small></button>
+          <button type="button" data-mult="1.4" aria-pressed="false">R16–R17<small>4 900 ₽</small></button>
+          <button type="button" data-mult="2.2" aria-pressed="false">R18–R19<small>7 700 ₽</small></button>
+          <button type="button" data-mult="3.4" aria-pressed="false">R20 и больше<small>11 900 ₽</small></button>
+        </div>
+
+        <p class="calc__label">Работы</p>
+        <div class="opts">
+          <label class="opt">
+            <input type="checkbox" data-price="3500" data-mins="45" data-name="Переобувка всех колёс">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Переобувка всех колёс<small>Снятие, перебортовка, установка</small></span>
+            <span class="opt__price">3 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="1200" data-mins="20" data-name="Балансировка, 4 колеса">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Балансировка, 4 колеса<small>Убирает вибрацию на скорости</small></span>
+            <span class="opt__price">1 200 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="700" data-mins="20" data-name="Ремонт прокола">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Ремонт прокола<small>Жгут или заплатка изнутри</small></span>
+            <span class="opt__price">700 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="1500" data-mins="40" data-name="Правка диска">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Правка диска<small>После ямы или бордюра</small></span>
+            <span class="opt__price">1 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="800" data-mins="20" data-name="Перестановка колёс местами">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Перестановка колёс местами<small>Чтобы резина изнашивалась ровнее</small></span>
+            <span class="opt__price">800 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="3500" data-fixed data-mins="10" data-name="Хранение шин, сезон">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Хранение шин, сезон<small>Склад, мойка и маркировка комплекта</small></span>
+            <span class="opt__price">3 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="800" data-fixed data-mins="30" data-name="Мойка колёс и дисков">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Мойка колёс и дисков<small>Снимаем тормозную пыль</small></span>
+            <span class="opt__price">800 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="600" data-fixed data-mins="15" data-name="Чернение резины">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Чернение резины<small>Освежает вид покрышек</small></span>
+            <span class="opt__price">600 ₽</span>
+          </label>
+        </div>
+      </div>
+
+      <aside class="calc__sum" aria-live="polite">
+        <p class="calc__label" style="margin:0">Предварительный расчёт</p>
+        <p class="calc__empty" id="calcEmpty">Отметьте работы слева — соберём смету.</p>
+        <ul class="calc__rows" id="calcRows"></ul>
+        <div class="calc__meta"><span>Коэффициент диаметра</span><span id="calcMult">×1,0</span></div>
+        <div class="calc__meta"><span>Время в боксе</span><span id="calcTime">—</span></div>
+        <div class="calc__total"><span>Итого</span><b id="calcTotal">—</b></div>
+        <span class="calc__off" id="calcOff" hidden>−10% за три работы и больше</span>
+        <a class="btn" href="#contacts">Записаться с этим расчётом</a>
+        <p class="calc__note">Расчёт ориентировочный и не является офертой. Точную цену
+          называет мастер после осмотра колёс и дисков.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PRICE TABLE ============================ -->
+<section class="section section--tight alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Прайс</p>
+        <h2>Переобувка по диаметрам</h2>
+        <p class="lead">Цена за комплект из четырёх колёс. Диапазон 3 500 – 11 999 ₽ указан
+          на карточке организации в Яндекс Картах.</p>
+      </div>
+    </div>
+
+    <div class="tablewrap rv">
+      <table>
+        <thead>
+          <tr><th scope="col">Диаметр</th><th scope="col">Для каких машин</th><th scope="col">Время</th><th scope="col">Комплект</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>R13–R15</b></td><td>Городские хэтчбеки и компактные седаны</td><td>от 45 мин</td><td class="num">3 500 ₽</td></tr>
+          <tr><td><b>R16–R17</b></td><td>Седаны бизнес-класса, компактные кроссоверы</td><td>от 55 мин</td><td class="num">4 900 ₽</td></tr>
+          <tr><td><b>R18–R19</b></td><td>Кроссоверы и внедорожники</td><td>от 70 мин</td><td class="num">7 700 ₽</td></tr>
+          <tr><td><b>R20 и больше</b></td><td>Крупные внедорожники, премиум, низкий профиль</td><td>от 90 мин</td><td class="num">11 900 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tablewrap rv" style="margin-top:var(--s-3)">
+      <table>
+        <thead>
+          <tr><th scope="col">Отдельные работы</th><th scope="col">Что делаем</th><th scope="col">Время</th><th scope="col">Цена</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><b>Балансировка, 4 колеса</b></td><td>Станок, грузики, проверка на биение</td><td>20 мин</td><td class="num">от 1 200 ₽</td></tr>
+          <tr><td><b>Ремонт прокола</b></td><td>Жгут или заплатка изнутри с разбортовкой</td><td>20 мин</td><td class="num">от 700 ₽</td></tr>
+          <tr><td><b>Правка диска</b></td><td>Прокатка на станке после ямы или бордюра</td><td>40 мин</td><td class="num">от 1 500 ₽</td></tr>
+          <tr><td><b>Перестановка колёс местами</b></td><td>Чтобы резина изнашивалась равномерно</td><td>20 мин</td><td class="num">от 800 ₽</td></tr>
+          <tr><td><b>Мойка колёс и дисков</b></td><td>Снятие тормозной пыли, чернение резины</td><td>30 мин</td><td class="num">от 800 ₽</td></tr>
+          <tr><td><b>Хранение шин, сезон</b></td><td>Мойка, маркировка, отапливаемый склад, выдача к записи</td><td>—</td><td class="num">от 3 500 ₽</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="note rv">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5M12 8h.01"/></svg>
+      С Яндекс Карт взят только диапазон переобувки. Разбивка по диаметрам и отдельные работы — ориентировочные, для макета.
+    </p>
+  </div>
+</section>
+
+<!-- ============================ STORAGE ============================ -->
+<section class="section section--tight" id="storage">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Хранение шин</p>
+        <h2>Балкон освобождается,<br>резина живёт дольше</h2>
+        <p class="lead">Шины не любят перепадов температуры, солнца и лежания стопкой на морозе.
+          На складе они хранятся правильно — и весной приезжают к вам в том же состоянии.</p>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step rv">
+        <h3>Снимаем и моем</h3>
+        <p>Комплект снимается при переобувке, моется и просушивается — на склад грязная резина не едет.</p>
+        <em>Входит в цену</em>
+      </div>
+      <div class="step rv">
+        <h3>Маркируем</h3>
+        <p>Каждое колесо подписывается по позиции на машине, чтобы весной поставить их обратно правильно.</p>
+        <em>Ваш номер и авто</em>
+      </div>
+      <div class="step rv">
+        <h3>Храним</h3>
+        <p>Отапливаемый склад, стеллажи, без солнца и перепадов. Диски не деформируются.</p>
+        <em>Сезон, 6 месяцев</em>
+      </div>
+      <div class="step rv">
+        <h3>Привозим к записи</h3>
+        <p>Звоните, записываетесь на переобувку — комплект уже ждёт в боксе к вашему времени.</p>
+        <em>Без доплаты</em>
+      </div>
+    </div>
+
+    <div class="feats rv" style="margin-top:var(--s-5)">
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Отапливаемый склад</h3>
+        <p>Без промерзания и перепадов, из-за которых резина дубеет и трескается.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.2 8-10V5l-8-3-8 3v7c0 5.8 8 10 8 10z"/></svg></div>
+        <h3>Комплект застрахован</h3>
+        <p>Если с шинами что-то случится на складе — это наша ответственность, не ваша.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Выдача в день записи</h3>
+        <p>Не нужно приезжать за резиной отдельно — она уже в боксе к вашему времени.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <h3>Осмотр перед выдачей</h3>
+        <p>Смотрим остаток протектора и говорим, доживёт ли комплект до следующего сезона.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ WHEN ============================ -->
+<section class="section section--tight alt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Когда переобуваться</p>
+        <h2>Не по календарю, а по градусам</h2>
+        <p class="lead">Ориентир — устойчивые +7 °C. Выше этой отметки зимняя резина
+          начинает «плыть» и хуже тормозит, ниже — летняя дубеет.</p>
+      </div>
+    </div>
+
+    <div class="dirs">
+      <article class="dir rv">
+        <span class="dir__num">Весна</span>
+        <div class="dir__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></div>
+        <h3>На летнюю — в апреле</h3>
+        <p>Когда ночью перестаёт подмерзать. Приезжайте в будний день до обеда —
+          в апрельские выходные очередь заметная.</p>
+        <div class="dir__foot"><small>Пик записи</small><b>Апрель</b></div>
+      </article>
+
+      <article class="dir dir--blue rv">
+        <span class="dir__num">Осень</span>
+        <div class="dir__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></div>
+        <h3>На зимнюю — в октябре</h3>
+        <p>Не ждите первого снега: в этот день переобуться хочет вся Москва,
+          и записи нет ни у кого.</p>
+        <div class="dir__foot"><small>Пик записи</small><b>Октябрь</b></div>
+      </article>
+
+      <article class="dir rv">
+        <span class="dir__num">Круглый год</span>
+        <div class="dir__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Прокол — в любой день</h3>
+        <p>Ремонт прокола делаем без записи, если есть свободный пост.
+          Обычно это двадцать минут.</p>
+        <div class="dir__foot"><small>Ремонт прокола</small><b>700 ₽</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ OCCUPANCY ============================ -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Загруженность</p>
+        <h2>Выберите свободное окно</h2>
+        <p class="lead">В сезон переобувки нагрузка выше обычной. Синим отмечен текущий час.</p>
+      </div>
+    </div>
+
+    <div class="load rv" id="load">
+      <div class="load__days" id="loadDays" role="group" aria-label="День недели">
+        <button type="button" aria-pressed="false">Пн</button>
+        <button type="button" aria-pressed="false">Вт</button>
+        <button type="button" aria-pressed="false">Ср</button>
+        <button type="button" aria-pressed="false">Чт</button>
+        <button type="button" aria-pressed="false">Пт</button>
+        <button type="button" aria-pressed="false">Сб</button>
+        <button type="button" aria-pressed="false">Вс</button>
+      </div>
+      <div class="load__chart" id="loadChart"></div>
+      <div class="load__axis" id="loadAxis"></div>
+      <div class="load__legend">
+        <span><i style="background:var(--line)"></i>Свободно</span>
+        <span><i style="background:var(--sun-hi)"></i>Средняя загруженность</span>
+        <span><i style="background:var(--sun)"></i>Высокая загруженность</span>
+        <span><i style="background:var(--blue)"></i>Сейчас</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="section section--tight alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <div>
+        <p class="eyebrow">Вопросы</p>
+        <h2>О шинах и хранении</h2>
+      </div>
+    </div>
+
+    <div class="faq rv">
+      <details open>
+        <summary>Сколько по времени занимает переобувка?</summary>
+        <div class="faq__body"><p>Комплект из четырёх колёс с балансировкой — около часа для R16–R17.
+          Крупные диаметры дольше: до полутора часов для R20 и больше. В пик сезона плюс время ожидания поста.</p></div>
+      </details>
+      <details>
+        <summary>Нужна ли балансировка каждый раз?</summary>
+        <div class="faq__body">
+          <p>При смене резины — да, обязательно. Грузики теряются, резина садится на диск иначе,
+            и без балансировки на 90–110 км/ч появляется вибрация на руле.</p>
+          <p>Если просто переставляете колёса местами — можно обойтись без неё.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Что если резину нельзя отремонтировать?</summary>
+        <div class="faq__body"><p>Скажем сразу и покажем почему: боковой порез, расслоение корда
+          или прокол у самой кромки не ремонтируются безопасно. Заклеить «чтобы доехать» —
+          это не к нам, здесь речь о вашей безопасности на трассе.</p></div>
+      </details>
+      <details>
+        <summary>Сколько стоит хранение и как оплачивать?</summary>
+        <div class="faq__body"><p>От 3 500 ₽ за сезон, оплата при сдаче комплекта.
+          Карта, СБП, наличные или безнал для юрлиц.</p></div>
+      </details>
+      <details>
+        <summary>Можно сдать на хранение шины, купленные не у вас?</summary>
+        <div class="faq__body"><p>Да, происхождение комплекта неважно. Осмотрим, помоем,
+          промаркируем и заберём на склад.</p></div>
+      </details>
+      <details>
+        <summary>А если я не заберу шины вовремя?</summary>
+        <div class="faq__body"><p>Позвоним и напомним до конца срока. Хранение можно продлить —
+          комплект никуда не денется и не будет утилизирован без вашего согласия.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTACTS ============================ -->
+<section class="section section--tight" id="contacts">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Запись на шиномонтаж</p>
+        <h2>Подберём время без очереди</h2>
+      </div>
+    </div>
+
+    <div class="contact">
+      <div class="map rv">
+        <div class="map__grid" aria-hidden="true"></div>
+        <div class="map__road map__road--1" aria-hidden="true"></div>
+        <div class="map__road map__road--2" aria-hidden="true"></div>
+        <div class="map__pulse" aria-hidden="true"></div>
+        <div class="map__pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="map__info">
+          <h3>Автокомплекс «4 Солнца»</h3>
+          <div class="map__meta">
+            <div class="meta"><small>Адрес</small><b>Большая Татарская ул., 7, корп. 2</b></div>
+            <div class="meta"><small>Телефон</small><b><a href="tel:+74956680833">+7 (495) 668-08-33</a></b></div>
+            <div class="meta"><small>Режим</small><b>Ежедневно до 21:00</b></div>
+          </div>
+          <div class="metro">
+            <span><i aria-hidden="true"></i>Новокузнецкая — 420 м</span>
+            <span><i aria-hidden="true"></i>Своя парковка</span>
+          </div>
+          <div class="hero__actions" style="margin-top:var(--s-4)">
+            <a class="btn btn--ghost btn--sm"
+               href="https://yandex.ru/maps/org/4_solntsa/1293006412/?ll=37.632255%2C55.741754&amp;z=17.05"
+               target="_blank" rel="noopener noreferrer">Открыть в Яндекс&nbsp;Картах</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="form rv" data-validate novalidate>
+        <div class="form__body">
+          <p class="eyebrow" style="margin-bottom:var(--s-2)">Заявка</p>
+          <h3 style="margin-bottom:var(--s-4)">Записаться на шиномонтаж</h3>
+
+          <div class="field">
+            <label for="t-name">Как к вам обращаться</label>
+            <input id="t-name" name="name" type="text" placeholder="Ясин" autocomplete="name" required>
+            <span class="err">Введите имя</span>
+          </div>
+          <div class="row2">
+            <div class="field">
+              <label for="t-tel">Телефон</label>
+              <input id="t-tel" name="tel" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+              <span class="err">Нужно 11 цифр</span>
+            </div>
+            <div class="field">
+              <label for="t-size">Размер колёс</label>
+              <input id="t-size" name="size" type="text" placeholder="R17">
+              <span class="err">&nbsp;</span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="t-srv">Что нужно</label>
+            <select id="t-srv" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Переобувка всех колёс</option>
+              <option>Балансировка</option>
+              <option>Ремонт прокола</option>
+              <option>Правка диска</option>
+              <option>Перестановка колёс местами</option>
+              <option>Сдать шины на хранение</option>
+              <option>Забрать шины с хранения</option>
+              <option>Комплекс «Сезон»</option>
+            </select>
+            <span class="err">Выберите услугу</span>
+          </div>
+
+          <button class="btn" type="submit">Записаться</button>
+          <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки персональных данных</a>. Перезваниваем в течение 15 минут.</p>
+        </div>
+
+        <div class="form__ok" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>
+          <h3>Заявка принята</h3>
+          <p style="color:var(--ink-2);margin:0;max-width:34ch">Перезвоним в течение 15 минут и подберём свободное окно.</p>
+          <p style="color:var(--ink-3);font-size:.79rem;margin:0">Это макет — форма не отправляет данные на сервер.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap rv">
+    <p class="eyebrow" style="justify-content:center">Сезон близко</p>
+    <h2>Запишитесь заранее —<br>переобуетесь без очереди</h2>
+    <p class="lead">В пик сезона свободные окна разбирают за несколько дней.
+      Позвоните сейчас, приедете когда удобно.</p>
+    <div class="hero__actions">
+      <a class="btn" href="tel:+74956680833">+7 (495) 668-08-33</a>
+      <a class="btn btn--ghost" href="#contacts">Оставить заявку</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo__mark" aria-hidden="true">4</span>
+          <span class="logo__txt"><b>4 Солнца</b><span>Большая Татарская 7к2</span></span>
+        </a>
+        <p class="footer__note">Автокомплекс в центре Москвы: шиномонтаж, автомойка,
+          детейлинг и сезонное хранение шин.</p>
+      </div>
+      <div>
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="tires.html">Шиномонтаж</a></li>
+          <li><a href="services.html#wash">Автомойка</a></li>
+          <li><a href="services.html#clean">Химчистка</a></li>
+          <li><a href="services.html#detail">Детейлинг</a></li>
+          <li><a href="#storage">Хранение шин</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Комплекс</h4>
+        <ul>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="index.html#process">Как проходит визит</a></li>
+          <li><a href="#faq">Вопросы и ответы</a></li>
+          <li><a href="index.html#reviews">Отзывы</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Связаться</h4>
+        <address>
+          <b><a href="tel:+74956680833">+7 (495) 668-08-33</a></b>
+          Москва, Большая Татарская ул., 7, корп. 2<br>
+          Ежедневно до 21:00<br>
+          м. Новокузнецкая — 420 м
+        </address>
+      </div>
+    </div>
+    <div class="footer__bot">
+      <span>© 2026 Автокомплекс «4 Солнца»</span>
+      <span>Политика конфиденциальности · Публичная оферта</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

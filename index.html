@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4 Солнца — шиномонтаж, автомойка и детейлинг в центре Москвы</title>
+<meta name="description" content="4 Солнца на Большой Татарской, 7к2 — шиномонтаж, автомойка и детейлинг в 400 метрах от метро Новокузнецкая. Переобувка от 3500 ₽, химчистка салона от 12 000 ₽. Рейтинг 4,3 на Яндекс Картах.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============================ HEADER ============================ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a class="logo" href="index.html" aria-label="4 Солнца — на главную">
+      <span class="logo__mark" aria-hidden="true">4</span>
+      <span class="logo__txt"><b>4 Солнца</b><span>Большая Татарская 7к2</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="services.html">Услуги и цены</a>
+      <a href="tires.html">Шиномонтаж</a>
+      <a href="about.html">О комплексе</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header__cta">
+      <a class="header__tel" href="tel:+74956680833">+7 (495) 668-08-33</a>
+      <a class="btn" href="#contacts">Записаться</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="index.html">Главная</a>
+  <a href="services.html">Услуги и цены</a>
+  <a href="tires.html">Шиномонтаж</a>
+  <a href="about.html">О комплексе</a>
+  <a href="#reviews">Отзывы</a>
+  <a href="#contacts">Контакты</a>
+  <a href="tel:+74956680833">+7 (495) 668-08-33</a>
+  <a class="btn" href="#contacts">Записаться</a>
+</div>
+
+<main id="top">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div>
+      <p class="hero__badge">
+        <span class="dot" aria-hidden="true"></span>
+        Открыто до 21:00 · 420 м от «Новокузнецкой»
+        <span class="pill">4,3 ★ · 139 оценок</span>
+      </p>
+
+      <h1>Шиномонтаж, мойка<br>и детейлинг —<br><em>в одном заезде</em></h1>
+
+      <p class="hero__lead">
+        Автокомплекс в центре Москвы, на Большой Татарской. Переобулись, помыли машину
+        и сдали шины на хранение — за один визит, пока вы ждёте в зале с Wi-Fi.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn" href="#calc">Рассчитать переобувку</a>
+        <a class="btn btn--ghost" href="services.html">Услуги и цены</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><b data-count="139">0</b><span>оценок на Яндексе</span></div>
+        <div class="stat"><b data-count="77">0</b><span>отзывов</span></div>
+        <div class="stat"><b data-count="420" data-suffix=" м">0</b><span>до метро</span></div>
+        <div class="stat"><b data-count="21" data-suffix=":00">0</b><span>работаем до</span></div>
+      </div>
+    </div>
+
+    <div class="hero__vis" aria-hidden="true">
+      <div class="rays" id="rays"></div>
+      <div class="sun"></div>
+
+      <span class="chip chip--1">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
+        Переобувка от 3 500 ₽
+      </span>
+      <span class="chip chip--2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 6.5 9.6a7 7 0 1 0 11 0z"/></svg>
+        8 видов мойки
+      </span>
+      <span class="chip chip--3">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-9"/></svg>
+        Хранение шин
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MARQUEE ============================ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Шиномонтаж</span><span>Балансировка</span><span>Хранение шин</span><span>Автомойка</span>
+    <span>Химчистка салона</span><span>Детейлинг</span><span>Чернение резины</span><span>Защитный воск</span>
+    <span>Шиномонтаж</span><span>Балансировка</span><span>Хранение шин</span><span>Автомойка</span>
+    <span>Химчистка салона</span><span>Детейлинг</span><span>Чернение резины</span><span>Защитный воск</span>
+  </div>
+</div>
+
+<!-- ============================ DIRECTIONS ============================ -->
+<section class="section section--tight" id="dirs">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Три направления</p>
+        <h2>Всё, что нужно машине,<br>на одной площадке</h2>
+        <p class="lead">Не нужно ехать из шиномонтажа на мойку, а с мойки к детейлерам.
+          Мы делаем это в одном боксе и за один визит.</p>
+      </div>
+    </div>
+
+    <div class="dirs">
+      <article class="dir rv">
+        <span class="dir__num">01</span>
+        <div class="dir__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v5.5M12 15.5V21M3 12h5.5M15.5 12H21"/></svg>
+        </div>
+        <h3>Шиномонтаж</h3>
+        <p>Сезонная переобувка, ремонт проколов, балансировка и правка дисков. Плюс хранение
+          комплекта до следующего сезона — не занимаете балкон.</p>
+        <ul class="dir__list">
+          <li>Балансировка</li><li>Хранение шин</li><li>Правка дисков</li><li>Ремонт прокола</li>
+        </ul>
+        <div class="dir__foot"><small>Переобуть все колёса</small><b>3 500 ₽</b></div>
+      </article>
+
+      <article class="dir dir--blue rv">
+        <span class="dir__num">02</span>
+        <div class="dir__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 6.5 9.6a7 7 0 1 0 11 0z"/><path d="M12 18a3.5 3.5 0 0 1-3.5-3.5"/></svg>
+        </div>
+        <h3>Автомойка</h3>
+        <p>Восемь режимов: от быстрой бесконтактной до комплексной с мойкой двигателя,
+          днища и колёс. Моем и мотоциклы.</p>
+        <ul class="dir__list">
+          <li>Бесконтактная</li><li>Ручная</li><li>Комплексная</li><li>Двигатель</li><li>Днище</li><li>Мотоциклы</li>
+        </ul>
+        <div class="dir__foot"><small>Оценка клиентов</small><b>83%</b></div>
+      </article>
+
+      <article class="dir rv">
+        <span class="dir__num">03</span>
+        <div class="dir__ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.4 5.3L20 11l-5.6 2.7L12 19l-2.4-5.3L4 11l5.6-2.7z"/></svg>
+        </div>
+        <h3>Детейлинг</h3>
+        <p>Химчистка салона по элементам или целиком, полировка кузова, защитный воск,
+          чернение резины и предпродажная подготовка.</p>
+        <ul class="dir__list">
+          <li>Химчистка</li><li>Полировка</li><li>Защитный воск</li><li>Предпродажная</li>
+        </ul>
+        <div class="dir__foot"><small>Полная химчистка</small><b>12 000 ₽</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CALCULATOR ============================ -->
+<section class="section alt" id="calc">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Калькулятор</p>
+        <h2>Посчитайте переобувку<br>за пятнадцать секунд</h2>
+        <p class="lead">Выберите диаметр колёс и нужные работы. Цена переобувки зависит от размера —
+          от 3 500 ₽ за R13–R15 до 11 900 ₽ за R20 и больше.</p>
+      </div>
+    </div>
+
+    <div class="calc rv">
+      <div class="calc__panel">
+        <p class="calc__label">Диаметр колёс</p>
+        <div class="seg" role="group" aria-label="Диаметр колёс">
+          <button type="button" data-mult="1" aria-pressed="true">R13–R15<small>3 500 ₽</small></button>
+          <button type="button" data-mult="1.4" aria-pressed="false">R16–R17<small>4 900 ₽</small></button>
+          <button type="button" data-mult="2.2" aria-pressed="false">R18–R19<small>7 700 ₽</small></button>
+          <button type="button" data-mult="3.4" aria-pressed="false">R20 и больше<small>11 900 ₽</small></button>
+        </div>
+
+        <p class="calc__label">Работы</p>
+        <div class="opts">
+          <label class="opt">
+            <input type="checkbox" data-price="3500" data-mins="45" data-name="Переобувка всех колёс">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Переобувка всех колёс<small>Снятие, перебортовка, установка</small></span>
+            <span class="opt__price">3 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="1200" data-mins="20" data-name="Балансировка, 4 колеса">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Балансировка, 4 колеса<small>Убирает вибрацию на скорости</small></span>
+            <span class="opt__price">1 200 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="700" data-mins="20" data-name="Ремонт прокола">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Ремонт прокола<small>Жгут или заплатка изнутри</small></span>
+            <span class="opt__price">700 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="1500" data-mins="40" data-name="Правка диска">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Правка диска<small>После ямы или бордюра</small></span>
+            <span class="opt__price">1 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="3500" data-fixed data-mins="10" data-name="Хранение шин, сезон">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Хранение шин, сезон<small>Отапливаемый склад, мойка комплекта</small></span>
+            <span class="opt__price">3 500 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="900" data-fixed data-mins="25" data-name="Мойка кузова, бесконтактная">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Мойка кузова, бесконтактная<small>Пена, сушка, протирка</small></span>
+            <span class="opt__price">900 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="600" data-fixed data-mins="15" data-name="Чернение резины">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Чернение резины<small>Освежает вид покрышек</small></span>
+            <span class="opt__price">600 ₽</span>
+          </label>
+          <label class="opt">
+            <input type="checkbox" data-price="200" data-fixed data-mins="15" data-name="Химчистка ворсовых ковриков">
+            <span class="opt__box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span class="opt__txt">Химчистка ворсовых ковриков<small>Пока меняем резину</small></span>
+            <span class="opt__price">200 ₽</span>
+          </label>
+        </div>
+      </div>
+
+      <aside class="calc__sum" aria-live="polite">
+        <p class="calc__label" style="margin:0">Предварительный расчёт</p>
+        <p class="calc__empty" id="calcEmpty">Отметьте работы слева — соберём смету.</p>
+        <ul class="calc__rows" id="calcRows"></ul>
+
+        <div class="calc__meta"><span>Коэффициент диаметра</span><span id="calcMult">×1,0</span></div>
+        <div class="calc__meta"><span>Время в боксе</span><span id="calcTime">—</span></div>
+
+        <div class="calc__total"><span>Итого</span><b id="calcTotal">—</b></div>
+        <span class="calc__off" id="calcOff" hidden>−10% за три работы и больше</span>
+
+        <a class="btn" href="#contacts">Записаться с этим расчётом</a>
+        <p class="calc__note">Расчёт ориентировочный и не является офертой. Хранение, мойка и химчистка
+          от диаметра колёс не зависят — их цена фиксированная.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PRICE LIST ============================ -->
+<section class="section" id="prices">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Химчистка и детейлинг</p>
+        <h2>Можно целиком,<br>а можно по одному пятну</h2>
+        <p class="lead">Показано <span id="priceCount">10</span> позиций. Не обязательно заказывать полный
+          комплекс — почистим только руль, только коврики или только багажник.</p>
+      </div>
+      <a class="btn btn--ghost" href="services.html">Весь прайс</a>
+    </div>
+
+    <div class="prices" id="priceList">
+      <article class="price price--top rv" data-type="full">
+        <h3>Полная химчистка салона</h3>
+        <p>Глубокая очистка всего салона, удаление запахов и пятен, мойка всех элементов.
+          Самый частый заказ вместе с мойкой кузова.</p>
+        <div class="price__val"><b>12 000 ₽</b><small>от 5 часов</small></div>
+      </article>
+
+      <article class="price rv" data-type="parts">
+        <h3>Химчистка пола авто</h3>
+        <p>Ковролин по всей площади: глубокая очистка, удаление пятен и запахов.</p>
+        <div class="price__val"><b>2 800 ₽</b><small>2 часа</small></div>
+      </article>
+
+      <article class="price rv" data-type="parts">
+        <h3>Химчистка потолка</h3>
+        <p>Сухая и глубокая чистка обивки без провисания и разводов.</p>
+        <div class="price__val"><b>2 700 ₽</b><small>2 часа</small></div>
+      </article>
+
+      <article class="price rv" data-type="care">
+        <h3>Обработка сидений кондиционером</h3>
+        <p>Питание и освежение кожи или ткани после чистки.</p>
+        <div class="price__val"><b>1 500 ₽</b><small>1 час</small></div>
+      </article>
+
+      <article class="price rv" data-type="parts">
+        <h3>Химчистка багажника</h3>
+        <p>Удаляем грязь, пятна и запахи, дезинфицируем багажное отделение.</p>
+        <div class="price__val"><b>1 300 ₽</b><small>1 час</small></div>
+      </article>
+
+      <article class="price rv" data-type="parts">
+        <h3>Химчистка дверной карты</h3>
+        <p>Обивка и пластик двери: пятна, затёртости, следы от обуви.</p>
+        <div class="price__val"><b>1 000 ₽</b><small>40 мин</small></div>
+      </article>
+
+      <article class="price rv" data-type="care">
+        <h3>Чистка руля</h3>
+        <p>Снимаем засаленность и восстанавливаем кожаное покрытие.</p>
+        <div class="price__val"><b>500 ₽</b><small>30 мин</small></div>
+      </article>
+
+      <article class="price rv" data-type="care">
+        <h3>Чистка пластика и кожи салона</h3>
+        <p>Аккуратная очистка кресел, дверей и панелей безопасными средствами.</p>
+        <div class="price__val"><b>300 ₽</b><small>от 30 мин</small></div>
+      </article>
+
+      <article class="price rv" data-type="parts">
+        <h3>Химчистка ворсовых ковриков</h3>
+        <p>Выбиваем грязь, восстанавливаем ворс и внешний вид.</p>
+        <div class="price__val"><b>200 ₽</b><small>20 мин</small></div>
+      </article>
+
+      <article class="price rv" data-type="care">
+        <h3>Выведение пятна</h3>
+        <p>Точечно: кофе, краска, жир на сиденье или обивке.</p>
+        <div class="price__val"><b>200 ₽</b><small>20 мин</small></div>
+      </article>
+    </div>
+
+    <p class="note rv">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5M12 8h.01"/></svg>
+      Цены с Яндекс Карт, обновлены 31 июля. Итог зависит от степени загрязнения и размера салона.
+    </p>
+  </div>
+</section>
+
+<!-- ============================ PLANS ============================ -->
+<section class="section alt" id="plans">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Комплексы</p>
+        <h2>Три готовых сценария</h2>
+        <p class="lead">Собрали то, что чаще всего заказывают вместе. В комплексе дешевле,
+          чем те же работы по отдельности, и машина заезжает один раз.</p>
+      </div>
+    </div>
+
+    <div class="plans">
+      <article class="plan rv">
+        <div class="plan__top"><h3>Сезон</h3><span class="tag tag--soft">1,5 часа</span></div>
+        <p class="plan__sub">Переобуться и убрать старый комплект</p>
+        <div class="plan__price"><small>от</small><b>6 900 ₽</b></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Переобувка всех колёс</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Балансировка четырёх колёс</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Мойка и хранение снятого комплекта</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Чернение резины</li>
+          <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>Химчистка салона</li>
+        </ul>
+        <a class="btn btn--ghost" href="#contacts">Выбрать «Сезон»</a>
+      </article>
+
+      <article class="plan plan--best rv">
+        <div class="plan__top"><h3>Всё сразу</h3><span class="tag">Берут чаще</span></div>
+        <p class="plan__sub">Одна поездка вместо трёх</p>
+        <div class="plan__price"><small>от</small><b>16 900 ₽</b></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Переобувка и балансировка</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Комплексная мойка кузова</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Полная химчистка салона</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Хранение снятого комплекта</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Обработка сидений кондиционером</li>
+        </ul>
+        <a class="btn" href="#contacts">Выбрать «Всё сразу»</a>
+      </article>
+
+      <article class="plan rv">
+        <div class="plan__top"><h3>К продаже</h3><span class="tag tag--soft">1 день</span></div>
+        <p class="plan__sub">Предпродажная подготовка</p>
+        <div class="plan__price"><small>от</small><b>21 400 ₽</b></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Комплексная мойка с двигателем и днищем</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Полная химчистка салона и багажника</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Полировка кузова и защитный воск</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Чернение резины и чистка дисков</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Обработка кожи кондиционером</li>
+        </ul>
+        <a class="btn btn--ghost" href="#contacts">Выбрать «К продаже»</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FEATURES ============================ -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Пока вы ждёте</p>
+        <h2>Мелочи, из-за которых<br>к нам заезжают снова</h2>
+      </div>
+    </div>
+
+    <div class="feats rv">
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0M12 19.5h.01"/></svg></div>
+        <h3>Зал ожидания и Wi-Fi</h3>
+        <p>Можно поработать с ноутбуком, а не стоять в боксе. Розетки есть.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="13" rx="3"/><path d="M2 11h20"/></svg></div>
+        <h3>Оплата как удобно</h3>
+        <p>Карта, СБП, наличные, безнал для юрлиц. Предоплата не обязательна.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M6 17v-4l2-4h8l2 4v4"/><circle cx="8" cy="19" r="1.6"/><circle cx="16" cy="19" r="1.6"/></svg></div>
+        <h3>Своя парковка</h3>
+        <p>Не нужно искать место на Большой Татарской и платить за платную зону.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="8" r="2.2"/><circle cx="12" cy="5.5" r="2.2"/><circle cx="18" cy="8" r="2.2"/><path d="M12 10c-3 0-5 2.6-5 5.2 0 2 1.4 3.3 3.2 3.3h3.6c1.8 0 3.2-1.3 3.2-3.3C17 12.6 15 10 12 10z"/></svg></div>
+        <h3>Можно с собакой</h3>
+        <p>Питомца оставлять в машине не придётся — заходите вместе.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>Хранение шин</h3>
+        <p>Отапливаемый склад. Комплект моем перед закладкой и привозим к сезону.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-4.2 7-9.5V5.5L12 3 5 5.5V11.5C5 16.8 12 21 12 21z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Согласуем до начала</h3>
+        <p>Называем цену и срок до работ. По ходу сумма не растёт.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>Работаем до 21:00</h3>
+        <p>Успеваете заехать после работы, а не отпрашиваться днём.</p>
+      </div>
+      <div class="feat">
+        <div class="feat__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v11H4z"/><path d="M9 19h6M12 15v4"/></svg></div>
+        <h3>420 метров от метро</h3>
+        <p>«Новокузнецкая» и «Третьяковская» рядом — можно оставить машину и уехать по делам.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROCESS ============================ -->
+<section class="section section--tight alt" id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Как проходит визит</p>
+        <h2>Четыре шага без сюрпризов</h2>
+      </div>
+    </div>
+
+    <div class="steps">
+      <div class="step rv">
+        <h3>Звонок или заявка</h3>
+        <p>Уточняем задачу и подбираем время, чтобы не стоять в очереди в вечерний пик.</p>
+        <em>5 минут</em>
+      </div>
+      <div class="step rv">
+        <h3>Осмотр и смета</h3>
+        <p>Смотрим машину, называем точную цену и срок. Дальше сумма не меняется.</p>
+        <em>Бесплатно</em>
+      </div>
+      <div class="step rv">
+        <h3>Работаем</h3>
+        <p>Вы ждёте в зале с Wi-Fi или оставляете машину и уезжаете на метро.</p>
+        <em>От 30 минут</em>
+      </div>
+      <div class="step rv">
+        <h3>Приёмка</h3>
+        <p>Показываем результат до оплаты. Что-то не устроило — доделываем сразу.</p>
+        <em>До 21:00</em>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ OCCUPANCY ============================ -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Загруженность</p>
+        <h2>Когда лучше заезжать</h2>
+        <p class="lead">Вечером после работы и в субботу утром — самый пик, особенно в сезон
+          переобувки. Днём в будни почти всегда свободно.</p>
+      </div>
+    </div>
+
+    <div class="load rv" id="load">
+      <div class="load__days" id="loadDays" role="group" aria-label="День недели">
+        <button type="button" aria-pressed="false">Пн</button>
+        <button type="button" aria-pressed="false">Вт</button>
+        <button type="button" aria-pressed="false">Ср</button>
+        <button type="button" aria-pressed="false">Чт</button>
+        <button type="button" aria-pressed="false">Пт</button>
+        <button type="button" aria-pressed="false">Сб</button>
+        <button type="button" aria-pressed="false">Вс</button>
+      </div>
+      <div class="load__chart" id="loadChart"></div>
+      <div class="load__axis" id="loadAxis"></div>
+      <div class="load__legend">
+        <span><i style="background:var(--line)"></i>Свободно</span>
+        <span><i style="background:var(--sun-hi)"></i>Средняя загруженность</span>
+        <span><i style="background:var(--sun)"></i>Высокая загруженность</span>
+        <span><i style="background:var(--blue)"></i>Сейчас</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ REVIEWS ============================ -->
+<section class="section alt" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Отзывы</p>
+        <h2>139 оценок на Яндекс&nbsp;Картах</h2>
+      </div>
+      <a class="btn btn--ghost" href="https://yandex.ru/maps/org/4_solntsa/1293006412/" target="_blank" rel="noopener noreferrer">Все 77 отзывов</a>
+    </div>
+
+    <div class="aspects rv">
+      <div class="aspect">
+        <div class="aspect__top"><h3>Мойка</h3><b>83%</b></div>
+        <div class="track"><div class="fill" data-w="83"></div></div>
+        <span>положительных из 51 отзыва</span>
+      </div>
+      <div class="aspect">
+        <div class="aspect__top"><h3>Время ожидания</h3><b>80%</b></div>
+        <div class="track"><div class="fill" data-w="80"></div></div>
+        <span>положительных из 15 отзывов</span>
+      </div>
+      <div class="aspect">
+        <div class="aspect__top"><h3>Персонал</h3><b>79%</b></div>
+        <div class="track"><div class="fill" data-w="79"></div></div>
+        <span>положительных из 31 отзыва</span>
+      </div>
+    </div>
+
+    <div class="rev-top rv">
+      <div class="score">
+        <b>4,3</b>
+        <div class="stars" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" opacity=".3"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+        </div>
+        <span>139 оценок · 77 отзывов</span>
+      </div>
+
+      <div class="bars">
+        <div class="bar"><span>5</span><div class="track"><div class="fill" data-w="66"></div></div><span>66%</span></div>
+        <div class="bar"><span>4</span><div class="track"><div class="fill" data-w="18"></div></div><span>18%</span></div>
+        <div class="bar"><span>3</span><div class="track"><div class="fill" data-w="8"></div></div><span>8%</span></div>
+        <div class="bar"><span>2</span><div class="track"><div class="fill" data-w="3"></div></div><span>3%</span></div>
+        <div class="bar"><span>1</span><div class="track"><div class="fill" data-w="5"></div></div><span>5%</span></div>
+      </div>
+    </div>
+
+    <div class="reviews">
+      <article class="review rv">
+        <div class="review__stars" aria-label="Оценка 5 из 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+        </div>
+        <p>«Заказывал комплекс: мойка кузова плюс химчистка салона. Салон был сильно загрязнён —
+          особенно водительское сиденье и коврики. Мастера справились на отлично: всё отчистили,
+          запах убрали, материалы не повредили. Понравилось, что перед началом всё согласовали
+          и рассказали, сколько времени займёт. Цены адекватные».</p>
+        <div class="review__who">
+          <span class="ava" aria-hidden="true">КП</span>
+          <span><b>Константин П.</b><span>Знаток города 3 уровня · 19 июля</span></span>
+        </div>
+      </article>
+
+      <article class="review rv">
+        <div class="review__stars" aria-label="Оценка 5 из 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+        </div>
+        <p>«Отличное место, ребята профессионалы своего дела. Качественно отмыли кузов моего авто,
+          сделали влажную уборку салона. Кузов отполировали и нанесли защитный состав.
+          Также у них есть шиномонтаж и сезонное хранение шин. Всё на высшем уровне».</p>
+        <div class="review__who">
+          <span class="ava" aria-hidden="true">ВШ</span>
+          <span><b>Владимир Ш.</b><span>Знаток города 3 уровня · 23 июня</span></span>
+        </div>
+      </article>
+
+      <article class="review rv">
+        <div class="review__stars" aria-label="Оценка 5 из 5">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.5 7 .9-5 4.9 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.4l7-.9z"/></svg>
+        </div>
+        <p>«Хорошее место, заехал на шиномонтаж — сделали прокол, заодно и помыл машину.
+          Ребята отличные, всем рекомендую».</p>
+        <div class="review__who">
+          <span class="ava" aria-hidden="true">ЕЛ</span>
+          <span><b>Евгений Лысенко</b><span>3 августа</span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ NEWS ============================ -->
+<section class="section section--tight" id="news">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Новости</p>
+        <h2>Что у нас нового</h2>
+      </div>
+      <a class="btn btn--ghost" href="about.html">О комплексе</a>
+    </div>
+
+    <div class="posts">
+      <article class="post rv">
+        <div class="post__vis">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h16M6 16V10l2-4h8l2 4v6"/><circle cx="8.5" cy="19" r="1.8"/><circle cx="15.5" cy="19" r="1.8"/></svg>
+          <span class="tag tag--soft">Мойка</span>
+        </div>
+        <div class="post__body">
+          <time datetime="2026-07-31">31 июля</time>
+          <h3>Моем подкапотное пространство</h3>
+          <p>Делаем это так, чтобы двигатель и все элементы остались в полной безопасности,
+            а моторный отсек выглядел как с завода.</p>
+          <span class="post__more">Читать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="post rv">
+        <div class="post__vis" style="--c:var(--blue-soft)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg>
+          <span class="tag tag--soft">Шиномонтаж</span>
+        </div>
+        <div class="post__body">
+          <time datetime="2026-06-13">13 июня</time>
+          <h3>Профессиональный шиномонтаж: ваша безопасность на дороге</h3>
+          <p>Смена сезонов — не просто повод обновить гардероб, но и важное напоминание
+            проверить резину до того, как погода поменяется.</p>
+          <span class="post__more">Читать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="post rv">
+        <div class="post__vis">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
+          <span class="tag tag--soft">Хранение</span>
+        </div>
+        <div class="post__body">
+          <time datetime="2026-05-20">20 мая</time>
+          <h3>Открыли запись на летнее хранение шин</h3>
+          <p>Отапливаемый склад, мойка комплекта перед закладкой и доставка к боксу
+            в день вашей записи на переобувку.</p>
+          <span class="post__more">Читать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="section section--tight alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <div>
+        <p class="eyebrow">Вопросы</p>
+        <h2>Что спрашивают чаще всего</h2>
+      </div>
+    </div>
+
+    <div class="faq rv">
+      <details open>
+        <summary>Нужно ли записываться заранее?</summary>
+        <div class="faq__body">
+          <p>На мойку можно приехать без записи, но в вечерний пик и по субботам придётся подождать.
+            На шиномонтаж в сезон и на химчистку лучше записаться — так вы попадёте в свободный пост.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Сколько занимает переобувка?</summary>
+        <div class="faq__body"><p>Комплект из четырёх колёс с балансировкой — около часа.
+          В пиковые дни сезона может выйти дольше, поэтому мы называем срок при записи, а не по факту.</p></div>
+      </details>
+      <details>
+        <summary>Как работает хранение шин?</summary>
+        <div class="faq__body">
+          <p>Снимаем комплект, моем, маркируем и увозим на отапливаемый склад. К следующему сезону
+            привозим к вашей записи — вам не нужно везти резину самому и держать её на балконе.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Можно оставить машину и уехать?</summary>
+        <div class="faq__body"><p>Да, до «Новокузнецкой» 420 метров пешком, «Третьяковская» тоже рядом.
+          Многие оставляют машину на комплекс и возвращаются через несколько часов.</p></div>
+      </details>
+      <details>
+        <summary>Чем полная химчистка отличается от чистки по элементам?</summary>
+        <div class="faq__body">
+          <p>Полная за 12 000 ₽ — это весь салон целиком, с удалением запахов и мойкой всех элементов.
+            По элементам дешевле, если проблема локальная: например, только коврики за 200 ₽
+            или только багажник за 1 300 ₽.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Моете ли мотоциклы?</summary>
+        <div class="faq__body"><p>Моем. Отдельный режим, аккуратно по электрике и хрому.
+          Лучше позвонить заранее — под мотоцикл нужен свободный пост.</p></div>
+      </details>
+      <details>
+        <summary>Доступно ли помещение для людей на коляске?</summary>
+        <div class="faq__body">
+          <p>Само помещение доступно, есть оборудованный туалет и парковочное место.
+            Но вход пока с порогом и на коляске недоступен без помощи — позвоните заранее,
+            администратор встретит и поможет.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTACTS ============================ -->
+<section class="section" id="contacts">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Контакты и запись</p>
+        <h2>Большая Татарская, 7к2 —<br>420 метров от метро</h2>
+      </div>
+    </div>
+
+    <div class="contact">
+      <div class="map rv">
+        <div class="map__grid" aria-hidden="true"></div>
+        <div class="map__road map__road--1" aria-hidden="true"></div>
+        <div class="map__road map__road--2" aria-hidden="true"></div>
+        <div class="map__pulse" aria-hidden="true"></div>
+        <div class="map__pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+
+        <div class="map__info">
+          <h3>Автокомплекс «4 Солнца»</h3>
+          <div class="map__meta">
+            <div class="meta"><small>Адрес</small><b>Большая Татарская ул., 7, корп. 2</b></div>
+            <div class="meta"><small>Телефон</small><b><a href="tel:+74956680833">+7 (495) 668-08-33</a></b></div>
+            <div class="meta"><small>Режим</small><b>Ежедневно до 21:00</b></div>
+          </div>
+          <div class="metro">
+            <span><i aria-hidden="true"></i>Новокузнецкая — 420 м</span>
+            <span><i aria-hidden="true"></i>Третьяковская — рядом</span>
+            <span><i aria-hidden="true"></i>Своя парковка</span>
+          </div>
+          <div class="hero__actions" style="margin-top:var(--s-4)">
+            <a class="btn btn--ghost btn--sm"
+               href="https://yandex.ru/maps/org/4_solntsa/1293006412/?ll=37.632255%2C55.741754&amp;z=17.05"
+               target="_blank" rel="noopener noreferrer">Открыть в Яндекс&nbsp;Картах</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="form rv" data-validate novalidate>
+        <div class="form__body">
+          <p class="eyebrow" style="margin-bottom:var(--s-2)">Запись</p>
+          <h3 style="margin-bottom:var(--s-4)">Оставьте заявку</h3>
+
+          <div class="field">
+            <label for="f-name">Как к вам обращаться</label>
+            <input id="f-name" name="name" type="text" placeholder="Ясин" autocomplete="name" required>
+            <span class="err">Введите имя</span>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label for="f-tel">Телефон</label>
+              <input id="f-tel" name="tel" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+              <span class="err">Нужно 11 цифр</span>
+            </div>
+            <div class="field">
+              <label for="f-car">Автомобиль</label>
+              <input id="f-car" name="car" type="text" placeholder="Kia Rio, R16">
+              <span class="err">&nbsp;</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-srv">Что нужно</label>
+            <select id="f-srv" name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Переобувка — от 3 500 ₽</option>
+              <option>Ремонт прокола</option>
+              <option>Хранение шин</option>
+              <option>Мойка кузова</option>
+              <option>Полная химчистка салона — 12 000 ₽</option>
+              <option>Химчистка по элементам</option>
+              <option>Полировка и защитный воск</option>
+              <option>Комплекс «Сезон»</option>
+              <option>Комплекс «Всё сразу»</option>
+              <option>Комплекс «К продаже»</option>
+              <option>Не знаю — нужна консультация</option>
+            </select>
+            <span class="err">Выберите услугу</span>
+          </div>
+
+          <button class="btn" type="submit">Записаться</button>
+          <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="#">политикой обработки персональных данных</a>. Перезваниваем в течение 15 минут.</p>
+        </div>
+
+        <div class="form__ok" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>
+          <h3>Заявка принята</h3>
+          <p style="color:var(--ink-2);margin:0;max-width:34ch">Администратор перезвонит в течение 15 минут и подберёт удобное время.</p>
+          <p style="color:var(--ink-3);font-size:.79rem;margin:0">Это макет — форма не отправляет данные на сервер.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ BAND ============================ -->
+<section class="band">
+  <div class="wrap rv">
+    <p class="eyebrow" style="justify-content:center">Заезжайте</p>
+    <h2>Одна поездка вместо трёх</h2>
+    <p class="lead">Шиномонтаж, мойка и химчистка на одной площадке в центре.
+      Позвоните — подберём время, когда не придётся ждать.</p>
+    <div class="hero__actions">
+      <a class="btn" href="#contacts">Записаться</a>
+      <a class="btn btn--ghost" href="tel:+74956680833">+7 (495) 668-08-33</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html">
+          <span class="logo__mark" aria-hidden="true">4</span>
+          <span class="logo__txt"><b>4 Солнца</b><span>Большая Татарская 7к2</span></span>
+        </a>
+        <p class="footer__note">Автокомплекс в центре Москвы: шиномонтаж, автомойка,
+          детейлинг и сезонное хранение шин.</p>
+      </div>
+
+      <div>
+        <h4>Услуги</h4>
+        <ul>
+          <li><a href="tires.html">Шиномонтаж</a></li>
+          <li><a href="services.html#wash">Автомойка</a></li>
+          <li><a href="services.html#clean">Химчистка</a></li>
+          <li><a href="services.html#detail">Детейлинг</a></li>
+          <li><a href="tires.html#storage">Хранение шин</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Комплекс</h4>
+        <ul>
+          <li><a href="about.html">О нас</a></li>
+          <li><a href="#process">Как проходит визит</a></li>
+          <li><a href="#faq">Вопросы и ответы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Связаться</h4>
+        <address>
+          <b><a href="tel:+74956680833">+7 (495) 668-08-33</a></b>
+          Москва, Большая Татарская ул., 7, корп. 2<br>
+          Ежедневно до 21:00<br>
+          м. Новокузнецкая — 420 м
+        </address>
+      </div>
+    </div>
+
+    <div class="footer__bot">
+      <span>© 2026 Автокомплекс «4 Солнца»</span>
+      <span>Политика конфиденциальности · Публичная оферта</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+/* лучи солнца — генерируем, чтобы не плодить разметку руками */
+(function () {
+  var r = document.getElementById('rays');
+  if (!r) return;
+  for (var i = 0; i < 24; i++) {
+    var s = document.createElement('i');
+    s.style.transform = 'rotate(' + (i * 15) + 'deg)';
+    r.appendChild(s);
+  }
+})();
+</script>
+<script src="assets/app.js"></script>
+</body>
+</html>
